@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cars_print",
+  "source_file": "cars.sas",
+  "source_blob_sha": "93e8be6b903524482028815bc0370c503a6b3196",
+  "source_commit": "58c8cdcfcd27b1f5412cc475c427cf7cc1c1f951",
+  "notes": "PROC PRINT of sashelp.cars, script unmodified; autoexec caps input rows at 100."
+}
